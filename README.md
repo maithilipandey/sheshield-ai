@@ -7,7 +7,6 @@ SheShield AI is a smart AI-powered safety assistant built to help users stay saf
 ## 🚀 Live Demo
 
 👉 [https://sheshield-ai-uqpv.vercel.app/](https://sheshield-ai-uqpv.vercel.app/)
-
 ---
 
 ## ✨ Features
